@@ -61,7 +61,9 @@
     "no_page_errors": true,
     "mobile_no_horizontal_overflow": true,
     "verified_lookup": "§3.210",
-    "limitations": "file:// navigation blocked by environment. Browser QA used actual HTML via set_content, not live domain."
+    "limitations": "file:// navigation blocked by environment. Browser QA used actual HTML via set_content, not live domain.",
+    "public_mocked_shard_fetch_passed": true,
+    "public_mocked_shard_fetch_details": "Production asynchronous loader tested with all 21 source shards stubbed in Chromium; 2,710 entries including two additive concordances, §5.455 reachable, mobile overflow absent. Live HTTP page load not tested."
   },
   "unresolved": [
     "35 inherited source-alignment issues",
@@ -80,5 +82,12 @@
     "original_468_and_452_representations": "nested inherited unchanged",
     "original_R58C_container": "historically outstanding; reported in R58D",
     "total_historical_witness_denominator": "unknown"
+  },
+  "source_anchor_second_pass": {
+    "legacy_native_openings_digitally_located": 31,
+    "english_first_markers_digitally_located": 4,
+    "total_digital_anchors": 35,
+    "independent_print_certification": 0,
+    "classification": "Digital lexical and section-marker concordance only; historical 35 print-alignment obligations remain open"
   }
 }
