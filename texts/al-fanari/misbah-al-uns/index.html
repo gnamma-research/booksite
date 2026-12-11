@@ -21,10 +21,10 @@ html[data-theme="dark"]{--bg:#131d20;--panel:#1d292b;--ink:#e9e9e3;--muted:#afbe
 <div class="controls"><label>View <select id="mode"><option value="parallel">Arabic + English</option><option value="en">English only</option><option value="ar">Arabic only</option></select></label><button id="copy">Copy passage</button></div>
 <div class="warn" id="provenance">The content is a working translation. A portion of the earlier Arabic and English is drawn from native DOCX table cells rather than a newly edited critical text.</div>
 <div class="parallel" id="parallel">
-<section class="textpane en"><h3>English · original working translation</h3><div id="enText" class="content" lang="en"></div></section>
+<section class="textpane en"><h3 id="enHeading">English · working translation</h3><div id="enText" class="content" lang="en"></div></section>
 <section class="textpane ar"><h3>العربية · preserved electronic/native witness</h3><div id="arText" class="content" dir="rtl" lang="ar"></div></section>
 </div>
-<details id="inheritedDisclosure" hidden><summary>Show inherited Arabic and English for this section</summary><p>The saved source record is unchanged. This comparison shows exactly how it read before the opening was restored.</p><h3>Inherited English</h3><div class="notes" id="inheritedEn" lang="en"></div><h3>العربية قبل الاستدراك</h3><div class="notes" id="inheritedAr" lang="ar" dir="rtl"></div><p><a href="https://sites.dlib.nyu.edu/viewer/books/columbia_aco001365/35?embed=1&amp;lang=ar">Compare Fajr p. 27</a></p></details>
+<details id="inheritedDisclosure" hidden><summary>Show inherited Arabic and English for this section</summary><p>The saved source record is unchanged. This comparison shows exactly how it read before the working reader was revised.</p><h3>Inherited English</h3><div class="notes" id="inheritedEn" lang="en"></div><h3>العربية قبل الاستدراك</h3><div class="notes" id="inheritedAr" lang="ar" dir="rtl"></div><p id="openingWitness"><a href="https://sites.dlib.nyu.edu/viewer/books/columbia_aco001365/35?embed=1&amp;lang=ar">Compare Fajr p. 27</a></p></details>
 <details id="noteDisclosure"><summary>Provenance, text status and apparatus notes</summary><div id="notes" class="notes"></div></details>
 <div class="metadata" id="metadata"></div>
 <nav class="nav"><button id="prev">← Previous section</button><button id="next">Next section →</button></nav>
@@ -57,7 +57,13 @@ const preserveBoundary=r=>{
  if(!hasCompleteChapterTen||r.id!==chapterTenBoundary.id||r.english!==chapterTenBoundary.english_old||r.arabic!==chapterTenBoundary.arabic_old)return r;
  return {...r,english:chapterTenBoundary.english,arabic:chapterTenBoundary.arabic,notes:[...(r.notes||[]),chapterTenBoundary.notes]};
 };
-const all=prior.concat(newlyVisible).map(withOpening).map(preserveBoundary).sort((a,b)=>{const x=sortN(a),y=sortN(b);return x[0]-y[0]||x[1]-y[1]});
+const reviewedEnglish=[{"id":"3.255","old":"Next, how Existence is related to the Essence of the Real, to the realities of His attributes, and to the cosmic realities, and what this relation means under each consideration.","next":"Next, how Existence is related to the Essence of the Real, to the realities of His attributes, and to the cosmic realities, and what Existence means under each consideration.","note":"The masculine pronoun in «وما معناه بكل اعتبار» refers to existence, not to the relation; the Arabic is unchanged.","ar":"وما معناه بكل اعتبار"},{"id":"3.287","old":"An indication of this is the agreement of the two leading authorities of the theologians and philosophers that the Necessary’s existence is identical with His quiddity and that His quiddity is existent; thus He, too, is existent. For the meaning of “existent” (mawjūd) is “that to which existence belongs,” not “that from which existence proceeds”—unlike, hypothetically, “writer”; otherwise [the term] would not apply to what is created. Nor does it mean “that upon which existence is brought to bear”—as, for example, “the one struck” [maḍrūb]; otherwise it would not apply to the Creator.","next":"An indication of this is the agreement of the two leading authorities of the theologians and philosophers that the Necessary’s existence is identical with His quiddity and that His quiddity is existent; thus the Necessary’s existence, too, is existent. For the meaning of “existent” (mawjūd) is “that to which existence belongs,” not “that from which existence proceeds”—unlike, hypothetically, “writer”; otherwise [the term] would not apply to what is created. Nor does it mean “that upon which existence is brought to bear”—as, for example, “the one struck” [maḍrūb]; otherwise it would not apply to the Creator.","note":"The following objection (§3.288) confirms that the conclusion of «فكذا هو» concerns existence, not a repetition that the Necessary exists. Arabic unchanged.","ar":"وماهيته موجودة، فكذا هو"}];
+const withEnglishReview=r=>{
+ const edit=reviewedEnglish.find(x=>x.id===r.id);
+ if(!edit||r.english!==edit.old||!r.arabic?.includes(edit.ar))return r;
+ return {...r,english:edit.next,notes:[...(r.notes||[]),edit.note],englishReview:true,inheritedOpening:{english:r.english,arabic:r.arabic}};
+};
+const all=prior.concat(newlyVisible).map(withOpening).map(preserveBoundary).map(withEnglishReview).sort((a,b)=>{const x=sortN(a),y=sortN(b);return x[0]-y[0]||x[1]-y[1]});
 const byId=new Map();
 all.forEach((r,i)=>{byId.set(r.id,i);(r.aliases||[]).forEach(a=>byId.set(a,i))});
 const el=id=>document.getElementById(id);
@@ -68,6 +74,8 @@ function setItem(index,scroll=true){
  const row=all[current];
  const id=row.id;
  el("sTitle").textContent="§ "+id;
+ el("enHeading").textContent=row.englishReview?"English · revised working translation":"English · working translation";
+ el("openingWitness").hidden=!!row.englishReview;
  el("enText").textContent=row.english||"[No retained English text]";
  el("arText").textContent=row.arabic||"[Arabic text missing]";
  const inherited=el("inheritedDisclosure");
@@ -81,8 +89,11 @@ function setItem(index,scroll=true){
  quality==="native_DOCX_table_cells_unproofed"?"Original bilingual native DOCX table cells; alignment unproofed":
  quality==="English_first_master_plus_OpenITI_Arabic_unproofed"?"Original English-first translation + pinned Arabic; cross-witness proof pending":
  quality==="native_DOCX_table_cells_recovered_not_print_collated"?"Native bilingual table recovery · independent print proof pending":quality==="separate_native_master_concordance"?"Recovered native-master index concordance · no new translation":"Inherited first-pass bilingual working translation";
- if(row.inheritedOpening)el("status").textContent="Recovered bilingual opening · checked against Fajr p. 27";
- el("provenance").textContent=row.inheritedOpening?
+ if(row.englishReview)el("status").textContent="English corrected against the pinned Arabic · independent print proof pending";
+ else if(row.inheritedOpening)el("status").textContent="Recovered bilingual opening · checked against Fajr p. 27";
+ el("provenance").textContent=row.englishReview?
+ "The working English was corrected against the pinned Arabic. The source and original translation are preserved and can be compared below.":
+ row.inheritedOpening?
  "The recovered opening is shown in both languages. The original record is available below; see the apparatus for the Qurʾānic citation distinction.":
  quality==="newly_translated_fajr_print_checked"?
  "The Arabic is checked against an older print. The translation leaves the wording about the light as open as the source; see the apparatus.":
