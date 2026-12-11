@@ -169,7 +169,22 @@ if ptext:
     check("Modern source notes, including a corrupt word" not in full,"Editorial/source note leaked into reading text")
     check(not re.search(r"<p>\s*<a[^>]+>\s*(Read Arabic|Arabic source)",full),"Standalone source links leaked back into reading text")
     check("الحضرة العمائية" in main and "Cloud-like Presence" in full,"Already photographed p34 lemma not retained")
-check("70 optional notes" in main,"Apparatus summary count not updated")
+# Count actual entries so that moving an editorial note to the apparatus
+# updates the reader summary without freezing a historical count in this test.
+apparatus = re.search(r'<section[^>]*\bid="scholarly-apparatus"[\s\S]*?</section>', main)
+check(bool(apparatus), "Scholarly apparatus missing")
+if apparatus:
+    apparatus_html = apparatus.group(0)
+    summary = re.search(r"<summary>Scholarly apparatus · (\d+) source links and (\d+) optional notes</summary>", apparatus_html)
+    source_entries = re.findall(r'<li id="apparatus-p\d+">', apparatus_html)
+    note_count = len(re.findall(r"<li(?:\s[^>]*)?>", apparatus_html)) - len(source_entries)
+    check(bool(summary) and tuple(map(int, summary.groups())) == (len(source_entries), note_count),
+          "Apparatus summary does not agree with its source and note entries")
+    check(bool(re.search(r'id="apparatus-p143"(?:(?!id="apparatus-p144").)*The four foundations end here\.', apparatus_html, re.S)),
+          "B143 end-of-foundations note is missing from its apparatus")
+if ptext:
+    check("The four foundations end here." not in full and "New English working translation · Beirut B2007 pp. 140–145" not in full,
+          "B139 production heading or B143 page note leaked into the translation")
 required_controls=("fr-contents-open","fr-search-open","fr-bookmarks-open","fr-source-open","fr-font-down","fr-font-up","fr-theme","fr-wide","fr-markers","fr-focus","fr-copy","fr-print","fr-prev","fr-next","fr-save","fr-current","fr-progress-fill","fr-panel","fr-panel-title","fr-panel-body","fr-close","fr-exit-focus")
 for c in required_controls:
     check(f'id="{c}"' in main,f"Missing interactive control #{c}")
