@@ -1,3 +1,19 @@
+# Current status — 11 December 2026 (Stage XC, 090)
+
+**This heading supersedes the historical frontier in the archived entries below; those entries have been retained verbatim as historical records.**
+
+- **Introduction:** Beirut 2007 pp.18–145, **128/128 pages with complete working English**. The public [English reader](../continuous-translation.html) and [Arabic–English reader](../parallel-introduction.html) remain available; the former has bounded close-English corrections to pp.144–145.
+- **Digital Arabic source:** 128/128 source page labels reconstructed across **1,790 exact-coordinate spans**, no gaps and zero reconstruction failures. This is **not** certification of independently corrected English for all 1,790 spans.
+- **Historical hash audit:** 39 original-source versus UTF-8 field differences, 37 proof-register field differences; source and historical stored hash fields remain intact.
+- **Physical evidence:** 15 older bounded photographed Istanbul-1876 print loci plus a separate B90 Beirut-p90/Istanbul-C62 comparison. **Zero** whole original printed pages or manuscript folios independently line-collated; physical Beirut p87 and matching Beirut p91 remain unresolved.
+- **Close English/source work:** Stage LXXXIX (089) pp144–145 (11 reversible observations); Stage XC (090) pp90–91 and the separate Istanbul control (14 reversible observations). The online reader now incorporates **two bounded pp144–145 wording precisions**, with hadith source qualifications *outside* Farghānī's quoted text; the remaining proposals have not been silently adopted.
+- **Archival custody:** full bounded Stage XC ZIP 71,470,626 bytes, SHA-256 `a1a8480504243059ba71ca3afa18783d398370a371e60f7d865441201baa51d1` is verified **in the research chat**, **not** newly committed to GitHub or independently saved as a full Library receipt. Complete historical migration denominator unknown.
+- **Scope gate:** introduction only, including supplementary preface pp144–145; **no verse-by-verse commentary translated by this 128-page project**. The whole 2007 edition comprises 2 vols., 832 pages; the remaining commentary is approximately 650–690 printed pages, pending precise text/back-matter separation.
+
+**[Read the current dated editorial finalization ledger](EDITORIAL_FINALIZATION_2026_12_11.md).** Physical/manuscript critical collation, complete close-English verification and final downloadable critical-edition QA remain open.
+
+---
+
 ## Stage XXIV — complete digitized-source proofreading B2007 pp29–36 (17 November 2026)
 
 The last verified Stage XXIII frontier was B2007 p28, with 152 consecutive bilingual units. **Stage XXIV added 140 complete, new, source-ordered Arabic–English units on B2007 pp29–36**. All source excerpts were checked against the original archived modern B2007 online-digitized Arabic, and each of the now **292** cumulative units reconstructs its parent source page exactly across **19 consecutive printed-page positions (18–36)**. This is a **digital-source and editorial translation proof**, NOT independent physical printed-page collation, a manuscript-critical source text or peer-reviewed edition. The complete four-foundation introduction + concluding preface retains 128/128 working English and digital Arabic page labels.
