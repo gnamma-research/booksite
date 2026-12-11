@@ -136,20 +136,20 @@
         "Akbarian metaphysics",
         "comparative metaphysics"
       ],
-      "status": "introduction-128-page-working-english-reader-fully-equipped-and-browser-tested-560-graded-selected-bilingual-records-no-manuscript-collation",
+      "status": "introduction-working-English-complete-128-of-128-digital-Arabic-coordinate-reviewed-128-of-128-independent-print-and-close-English-not-complete",
       "language": [
         "ar-selected",
         "en-working-full-introduction",
         "en-selected-critical"
       ],
       "url": "texts/al-farghani/muntaha-al-madarik/",
-      "note": "Four foundations and concluding preface have continuous working English text across B2007 pp18–145 (128 page labels); Stage XXIV preserves all earlier work and extends contiguous modern digital-source clause review to pp18–36 (292 bilingual units, 140 newly on pp29–36), not the independent historical printed pages or manuscripts. The clean production reader has search/navigation/bookmarks/themes/mobile tools/print and a 128-page source appendix (70 optional notes). Selected bilingual Arabic–English source checks: 560 (284 from edited digitized Beirut Arabic, 276 from derivative secondary retranscription), with 12 corrected digital source-page citations and a new p138 digital clause. 15 bounded photographic historical PRINT comparisons, 7 digital differences and 8 agreements; 0 fully independently source-collated whole pages and 0 authenticated manuscript readings. Stage XXI additionally reconciled all 37 formerly flagged selected quotation locations, with 20 corrected Arabic quotations and six revised English extracts; full line-by-line translation proof and independent manuscript collation remain outstanding.",
+      "note": "Complete working English and exact digital Arabic coordinate coverage for the author's introduction, Beirut 2007 pp18–145 (128 page labels; 1,790 source-coordinate review spans, not all independently literal English proof units). Historical source SHA field mismatches 39, proof-register hash field mismatches 37, exact Arabic reconstruction failures zero. Stage LXXXIX close-English pp144–145 and Stage XC pp90–91 add 25 reversible notes, with two bounded English wording precisions applied online. Separate 15 bounded Istanbul-1876 print comparisons and a selected B90 Beirut-versus-Istanbul print control; zero complete printed pages or manuscripts independently collated. Subsequent Tāʾiyya verse commentary not translated in this project. Latest complete Stage XC two-branch recovery ZIP (71,470,626 B, SHA256 a1a8480504243059ba71ca3afa18783d398370a371e60f7d865441201baa51d1) verified in chat, not on GitHub.",
       "original_text_status": "complete-modern-digital-Arabic-working-transcription-unverified-against-physical-print",
       "translated_extracts": 32,
       "sampled_pages": "B2007 printed labels 18–145 all have selected Arabic–English review loci; NO whole printed page line-proofed",
       "manuscript_collation_status": "not-begun",
       "reading_mode": "full-English-primary-32-curated-Arabic-EN-extracts-secondary-560-graded-source-clauses-separate",
-      "editorial_status_url": "texts/al-farghani/muntaha-al-madarik/editorial/STATUS.md",
+      "editorial_status_url": "texts/al-farghani/muntaha-al-madarik/editorial/EDITORIAL_FINALIZATION_2026_12_11.md",
       "comparative_dossier_url": "texts/al-farghani/muntaha-al-madarik/editorial/COMPARISON.md",
       "glossary_url": "texts/al-farghani/muntaha-al-madarik/editorial/GLOSSARY.md",
       "related_text_ids": [
@@ -167,19 +167,19 @@
       "working_english_draft_printed_pages_count": 128,
       "digital_source_contiguous_proof_page_span": [
         18,
-        36
+        145
       ],
-      "digital_source_contiguous_proof_page_count": 19,
-      "digital_source_contiguous_proof_clause_count": 292,
-      "next_continuous_proof_page": 37,
-      "next_continuous_proof_arabic": "( واسم المريد ) المتعين بها هو الطالب",
+      "digital_source_contiguous_proof_page_count": 128,
+      "digital_source_contiguous_proof_clause_count": null,
+      "next_continuous_proof_page": null,
+      "next_continuous_proof_arabic": null,
       "full_arabic_introduction_collated": false,
       "continuous_bilingual_edition_complete": false,
       "verified_manuscript_variants": 0,
       "new_working_english_pages_this_stage": [],
       "new_english_draft_pages_count": 0,
       "full_authorial_introduction_translation_complete": false,
-      "latest_cumulative_handoff_url": "texts/al-farghani/muntaha-al-madarik/editorial/FULL_CUMULATIVE_CHECKPOINT_024.md",
+      "latest_cumulative_handoff_url": "texts/al-farghani/muntaha-al-madarik/editorial/EDITORIAL_FINALIZATION_2026_12_11.md",
       "handoff_archive_url": "texts/al-farghani/muntaha-al-madarik/handoffs.html",
       "handoff_index_url": "texts/al-farghani/muntaha-al-madarik/editorial/HANDOFFS.md",
       "latest_stage_manifest_url": "texts/al-farghani/muntaha-al-madarik/editorial/STAGE_MANIFEST_CONTINUOUS_024.json",
@@ -224,7 +224,19 @@
         "citation",
         "print",
         "graded bilingual review"
-      ]
+      ],
+      "digital_source_coordinate_review_span_count": 1790,
+      "digital_source_coordinate_review_unit_semantics": "Exact Arabic offsets and source reconstruction; does not imply 1,790 independently proofread literal English clauses",
+      "historical_stage024_proof_clause_count": 292,
+      "next_editorial_frontier": "Close Arabic-English collation of unreviewed prose; actual physical Beirut p87/p91, historical hash audit, source-graded hadith reports, PDF/reader QA",
+      "working_english_draft_complete": true,
+      "latest_cumulative_archive_receipt": "chat-local-only; Stage XC full ZIP not uploaded to repository",
+      "latest_stage_number": 90,
+      "independent_complete_physical_print_pages_collated": 0,
+      "independent_manuscript_folios_collated": 0,
+      "historical_original_source_hash_field_discrepancies": 39,
+      "historical_proof_register_hash_field_discrepancies": 37,
+      "source_reconstruction_failures": 0
     },
     {
       "id": "ghazali-mustasfa",
