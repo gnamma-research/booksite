@@ -2,6 +2,10 @@
 
 **Validated 11 December 2026.** These measurements are from the *actual checked-in current English and bilingual reader HTML*, not from an inferred page catalogue. **This is a structural reader QA register, not a new independent Arabic–English word-for-word collation.**
 
+## Update — Stage XCI (091), 11 December 2026
+
+**B97–116 now have bounded close-English editorial passes** (B97–100: 30 observations; B101–106: 35; B107–116: 47). This is **20 of the 49 later-source page positions reviewed with anchored editorial questions**, not 20 pages certified final without queries. **B117–145 (29 pages) remain the next close-English queue.** The B107→108 page-join error and B114 permission/command wording have been corrected in the GitHub reader. See [exact source-graded B97–116 editorial handoff](CLOSE_ENGLISH_B97_116_PROGRESS_2026_12_11.md). All 1,790 Arabic source-coordinate units and older source/witness fields remain unchanged.
+
 ## Summary of checks
 - Checked **128/128** online English page anchors B2007 pp18–145; **128/128** corresponding online Arabic–English page anchors. All pages have substantive English prose (at least 20 words). English reader word-count estimate from tag-stripped page sections: **57,479 words**, including page titles and occasional page markup text. This is a structural size measure, not a certified translation word count.
 - **79 positions (pp18–96)** have the inherited bilingual source-facing clause-review lineage (Stage LXXXIV: 1,477 cumulative units). Distinct from independent print/manuscript proof.
@@ -94,26 +98,26 @@ Each entry links straight to the reading page and the page-aligned Arabic. Later
 | [94](../continuous-translation.html#b2007-p94) · [Arabic](../parallel-introduction.html#p94) | 391 | Clause-review lineage |
 | [95](../continuous-translation.html#b2007-p95) · [Arabic](../parallel-introduction.html#p95) | 414 | Clause-review lineage |
 | [96](../continuous-translation.html#b2007-p96) · [Arabic](../parallel-introduction.html#p96) | 391 | Clause-review lineage |
-| [97](../continuous-translation.html#b2007-p97) · [Arabic](../parallel-introduction.html#p97) | 470 | Coordinate + working English |
-| [98](../continuous-translation.html#b2007-p98) · [Arabic](../parallel-introduction.html#p98) | 351 | Coordinate + working English |
-| [99](../continuous-translation.html#b2007-p99) · [Arabic](../parallel-introduction.html#p99) | 508 | Coordinate + working English |
-| [100](../continuous-translation.html#b2007-p100) · [Arabic](../parallel-introduction.html#p100) | 482 | Coordinate + working English |
-| [101](../continuous-translation.html#b2007-p101) · [Arabic](../parallel-introduction.html#p101) | 267 | Coordinate + working English |
-| [102](../continuous-translation.html#b2007-p102) · [Arabic](../parallel-introduction.html#p102) | 343 | Coordinate + working English |
-| [103](../continuous-translation.html#b2007-p103) · [Arabic](../parallel-introduction.html#p103) | 392 | Coordinate + working English |
-| [104](../continuous-translation.html#b2007-p104) · [Arabic](../parallel-introduction.html#p104) | 403 | Coordinate + working English |
-| [105](../continuous-translation.html#b2007-p105) · [Arabic](../parallel-introduction.html#p105) | 373 | Coordinate + working English |
-| [106](../continuous-translation.html#b2007-p106) · [Arabic](../parallel-introduction.html#p106) | 410 | Coordinate + working English |
-| [107](../continuous-translation.html#b2007-p107) · [Arabic](../parallel-introduction.html#p107) | 424 | Coordinate + working English |
-| [108](../continuous-translation.html#b2007-p108) · [Arabic](../parallel-introduction.html#p108) | 362 | Coordinate + working English |
-| [109](../continuous-translation.html#b2007-p109) · [Arabic](../parallel-introduction.html#p109) | 432 | Coordinate + working English |
-| [110](../continuous-translation.html#b2007-p110) · [Arabic](../parallel-introduction.html#p110) | 468 | Coordinate + working English |
-| [111](../continuous-translation.html#b2007-p111) · [Arabic](../parallel-introduction.html#p111) | 394 | Coordinate + working English |
-| [112](../continuous-translation.html#b2007-p112) · [Arabic](../parallel-introduction.html#p112) | 345 | Coordinate + working English |
-| [113](../continuous-translation.html#b2007-p113) · [Arabic](../parallel-introduction.html#p113) | 373 | Coordinate + working English |
-| [114](../continuous-translation.html#b2007-p114) · [Arabic](../parallel-introduction.html#p114) | 421 | Coordinate + working English |
-| [115](../continuous-translation.html#b2007-p115) · [Arabic](../parallel-introduction.html#p115) | 337 | Coordinate + working English |
-| [116](../continuous-translation.html#b2007-p116) · [Arabic](../parallel-introduction.html#p116) | 450 | Coordinate + working English |
+| [97](../continuous-translation.html#b2007-p97) · [Arabic](../parallel-introduction.html#p97) | 470 | Close English editorial review — anchored; uncertainties still open |
+| [98](../continuous-translation.html#b2007-p98) · [Arabic](../parallel-introduction.html#p98) | 351 | Close English editorial review — anchored; uncertainties still open |
+| [99](../continuous-translation.html#b2007-p99) · [Arabic](../parallel-introduction.html#p99) | 508 | Close English editorial review — anchored; uncertainties still open |
+| [100](../continuous-translation.html#b2007-p100) · [Arabic](../parallel-introduction.html#p100) | 482 | Close English editorial review — anchored; uncertainties still open |
+| [101](../continuous-translation.html#b2007-p101) · [Arabic](../parallel-introduction.html#p101) | 267 | Close English editorial review — anchored; uncertainties still open |
+| [102](../continuous-translation.html#b2007-p102) · [Arabic](../parallel-introduction.html#p102) | 343 | Close English editorial review — anchored; uncertainties still open |
+| [103](../continuous-translation.html#b2007-p103) · [Arabic](../parallel-introduction.html#p103) | 392 | Close English editorial review — anchored; uncertainties still open |
+| [104](../continuous-translation.html#b2007-p104) · [Arabic](../parallel-introduction.html#p104) | 403 | Close English editorial review — anchored; uncertainties still open |
+| [105](../continuous-translation.html#b2007-p105) · [Arabic](../parallel-introduction.html#p105) | 373 | Close English editorial review — anchored; uncertainties still open |
+| [106](../continuous-translation.html#b2007-p106) · [Arabic](../parallel-introduction.html#p106) | 410 | Close English editorial review — anchored; uncertainties still open |
+| [107](../continuous-translation.html#b2007-p107) · [Arabic](../parallel-introduction.html#p107) | 424 | Close English editorial review — anchored; uncertainties still open |
+| [108](../continuous-translation.html#b2007-p108) · [Arabic](../parallel-introduction.html#p108) | 362 | Close English editorial review — anchored; uncertainties still open |
+| [109](../continuous-translation.html#b2007-p109) · [Arabic](../parallel-introduction.html#p109) | 432 | Close English editorial review — anchored; uncertainties still open |
+| [110](../continuous-translation.html#b2007-p110) · [Arabic](../parallel-introduction.html#p110) | 468 | Close English editorial review — anchored; uncertainties still open |
+| [111](../continuous-translation.html#b2007-p111) · [Arabic](../parallel-introduction.html#p111) | 394 | Close English editorial review — anchored; uncertainties still open |
+| [112](../continuous-translation.html#b2007-p112) · [Arabic](../parallel-introduction.html#p112) | 345 | Close English editorial review — anchored; uncertainties still open |
+| [113](../continuous-translation.html#b2007-p113) · [Arabic](../parallel-introduction.html#p113) | 373 | Close English editorial review — anchored; uncertainties still open |
+| [114](../continuous-translation.html#b2007-p114) · [Arabic](../parallel-introduction.html#p114) | 421 | Close English editorial review — anchored; uncertainties still open |
+| [115](../continuous-translation.html#b2007-p115) · [Arabic](../parallel-introduction.html#p115) | 337 | Close English editorial review — anchored; uncertainties still open |
+| [116](../continuous-translation.html#b2007-p116) · [Arabic](../parallel-introduction.html#p116) | 450 | Close English editorial review — anchored; uncertainties still open |
 | [117](../continuous-translation.html#b2007-p117) · [Arabic](../parallel-introduction.html#p117) | 454 | Coordinate + working English |
 | [118](../continuous-translation.html#b2007-p118) · [Arabic](../parallel-introduction.html#p118) | 468 | Coordinate + working English |
 | [119](../continuous-translation.html#b2007-p119) · [Arabic](../parallel-introduction.html#p119) | 479 | Coordinate + working English |
