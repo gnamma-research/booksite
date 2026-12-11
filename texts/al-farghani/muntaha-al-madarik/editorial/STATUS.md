@@ -10,7 +10,7 @@
 - **Archival custody:** full bounded Stage XC ZIP 71,470,626 bytes, SHA-256 `a1a8480504243059ba71ca3afa18783d398370a371e60f7d865441201baa51d1` is verified **in the research chat**, **not** newly committed to GitHub or independently saved as a full Library receipt. Complete historical migration denominator unknown.
 - **Scope gate:** introduction only, including supplementary preface pp144–145; **no verse-by-verse commentary translated by this 128-page project**. The whole 2007 edition comprises 2 vols., 832 pages; the remaining commentary is approximately 650–690 printed pages, pending precise text/back-matter separation.
 
-**[Read the current dated editorial finalization ledger](EDITORIAL_FINALIZATION_2026_12_11.md).** Physical/manuscript critical collation, complete close-English verification and final downloadable critical-edition QA remain open.
+**[Read the current dated editorial finalization ledger](EDITORIAL_FINALIZATION_2026_12_11.md)** · **[128-page reader QA ledger and English-review queue](PAGE_BY_PAGE_ENGLISH_QA_LEDGER_2026_12_11.md)**. Physical/manuscript critical collation, complete close-English verification and final downloadable critical-edition QA remain open.
 
 ---
 
