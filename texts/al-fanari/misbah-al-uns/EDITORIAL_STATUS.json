@@ -1,0 +1,84 @@
+{
+  "edition": "Miṣbāḥ al-uns R59",
+  "date": "2026-12-11",
+  "authorial_pinned_source_chars": 1017644,
+  "last_authorial_section": "5.455",
+  "no_section_5_456": true,
+  "inherited_original_records_count": 2708,
+  "inherited_record_ids_unique": 2708,
+  "new_authorial_translations": 0,
+  "new_reading_presences": 2710,
+  "reader_native_Arabic_English_pairs": 1411,
+  "reader_English_first_Arabic_pairs": 238,
+  "reader_later_bilingual_pairs": 1059,
+  "reader_extra_native_index_concordances": [
+    "3.210",
+    "3.495"
+  ],
+  "structural_first_to_second_presentation_pass": {
+    "completed_working_records": 2708,
+    "total_working_records": 2708,
+    "percent": 100,
+    "meaning": "Every inherited record now has retrievable Arabic and English rendering. Not human independent semantic proofreading or critical collation."
+  },
+  "independent_human_proof": {
+    "completed": null,
+    "total": null,
+    "percent": null,
+    "status": "not certified; physical/independent witness and manuscript collation remain open"
+  },
+  "digital_five_note_visual_review": {
+    "completed": 5,
+    "total": 5,
+    "status": "inherited R58B digital proof"
+  },
+  "Khvajiwi_1416AH_original_print_note_photos": {
+    "completed": 0,
+    "total": 5
+  },
+  "Fajr_339_new_second_pass_readings": {
+    "completed": 0,
+    "total": 1,
+    "status": "ink not viewed in this stage"
+  },
+  "binary_parent_R58D": {
+    "file": "Misbah_Fanari_R58D_FULL_CUMULATIVE_20261211.zip",
+    "size_bytes": 246342068,
+    "sha256": "545473b4d118b5bc67a2609cbf95fbf61261f72a3c0db12bdf90572ab19dff14",
+    "source": "R58D full cumulative archive (nested, unchanged)",
+    "contains": "R58B original full (incl R58A, R58), Fajr comparison, all prior sources/masters/variants/apparatus/exports"
+  },
+  "browser_QA": {
+    "chromium_set_content_passed": true,
+    "desktop_viewport": [
+      1280,
+      900
+    ],
+    "mobile_viewport": [
+      390,
+      844
+    ],
+    "no_page_errors": true,
+    "mobile_no_horizontal_overflow": true,
+    "verified_lookup": "§3.210",
+    "limitations": "file:// navigation blocked by environment. Browser QA used actual HTML via set_content, not live domain."
+  },
+  "unresolved": [
+    "35 inherited source-alignment issues",
+    "31 missing original raw-source subanchors in legacy segmentation",
+    "12 lexical overlap flags in native vs original source (may be chapter-heading boundaries)",
+    "4 English-first missing original raw source fields recovered from pinned witness",
+    "physical print/manuscript collation for whole work",
+    "unverified historical translation variants",
+    "Fajr p339 §5.425 older witness",
+    "Khvajiwi first-print pp704/708/716/719/722",
+    "reader live-site acceptance still pending"
+  ],
+  "full_scope_binary_container_receipt": {
+    "R58D_parent_included": true,
+    "parent_sha256_verified": true,
+    "original_468_and_452_representations": "nested inherited unchanged",
+    "original_R58C_container": "historically outstanding; reported in R58D",
+    "total_historical_witness_denominator": "unknown"
+  }
+}
