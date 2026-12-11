@@ -1,4 +1,10 @@
-# Current status — 11 December 2026 (Stage XC, 090)
+# Current status — 11 December 2026 (Stage XCI, 091)
+
+**Additive close-English progress:** B97–100 (30 anchored observations) and B101–106 (35) were preserved as verified Library companion ZIPs, separate from Stage XC. B107–116 now adds 47 source-anchored close-English notes, including published corrections of the B107→108 vicegerency sentence and B114 prophet-permission/messenger-command distinction. **20/49 later positions have received bounded close review; 29 positions B117–145 remain.** See [close-English B97–116 editorial handoff](CLOSE_ENGLISH_B97_116_PROGRESS_2026_12_11.md) and [page QA ledger](PAGE_BY_PAGE_ENGLISH_QA_LEDGER_2026_12_11.md). Working draft 128/128 and digital coordinate review 128/128 unchanged; no new physical evidence or independently certified full-wording translation. Full Stage XCI cumulative chat ZIP: 71,555,338 bytes, SHA256 `1ac74d354abcaf996c34f90ca14a8f8bb8c2b37fc25c3210589c86a1eab42ee6`. **No new Library full-binary receipt.**
+
+---
+
+# Historical current-state checkpoint — Stage XC (090)
 
 **This heading supersedes the historical frontier in the archived entries below; those entries have been retained verbatim as historical records.**
 
