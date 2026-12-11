@@ -40,7 +40,7 @@ const rows=(await Promise.all(SHARDS.map(async path=>{const res=await fetch(path
 const extras=JSON.parse(document.getElementById("extras").textContent);
 const other=Object.values(extras).map(x=>({...x,source_class:"separate_native_master_concordance",notes:["Already translated in both native DOCX masters. Not added to inherited 2,708 records."]}));
 const restored=await fetch("reader-recovery-R59A.json").then(r=>{if(!r.ok)throw Error("Reader recovery data unavailable: "+r.status);return r.json()});
-const sortN=r=>{const m=/^(\\d+)\\.(\\d+)/.exec(r.id);return m?[Number(m[1]),Number(m[2])]:[999,999]};
+const sortN=r=>{const m=/^(\d+)\.(\d+)/.exec(r.id);return m?[Number(m[1]),Number(m[2])]:[999,999]};
 const all=rows.concat(other,restored).sort((a,b)=>{const x=sortN(a),y=sortN(b);return x[0]-y[0]||x[1]-y[1]});
 const byId=new Map();
 all.forEach((r,i)=>{byId.set(r.id,i);(r.aliases||[]).forEach(a=>byId.set(a,i))});
